@@ -9,11 +9,13 @@ services:
   db:
     image: postgres:13
     env_file: .env
+    restart: unless-stopped
     volumes:
       - pg_data:/var/lib/postgresql/data
   backend:
     build: ./backend/
     env_file: .env
+    restart: unless-stopped
     depends_on:
       - db
     volumes:
@@ -28,6 +30,7 @@ services:
   gateway:
     build: ./nginx/
     env_file: .env
+    restart: unless-stopped
     ports:
       - 9000:80
     volumes:
