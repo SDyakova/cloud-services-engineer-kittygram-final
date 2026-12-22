@@ -1,3 +1,5 @@
-repo_owner: ваш_логин_на_гитхабе
-kittygram_domain: полная ссылка (http://<ip-адрес вашей ВМ>:<порт gateway>) на ваш проект Kittygram
-dockerhub_username: ваш_логин_на_докерхабе 
+repo_owner: SDyakova
+kittygram_domain: https://kittygram-dyakova.ddnsfree.com
+taski_domain: https://taski-dyakova.ddnsfree.com
+dockerhub_username: ssdyakova
+vm_name: higher-front-back-dev-885ebdf2
